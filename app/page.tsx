@@ -148,6 +148,36 @@ export default function Home() {
           </div>
         </div>
 
+        {/* 中间件演示区域 */}
+        <div className="mt-12 mb-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4 text-center">中间件 (Middleware)</h2>
+          <Card className="max-w-4xl mx-auto hover:shadow-xl transition-all duration-300">
+            <CardHeader className="bg-gradient-to-r from-indigo-50 to-purple-50 border-b">
+              <CardTitle className="text-xl flex items-center space-x-2">
+                <Server className="h-6 w-6 text-indigo-600" />
+                <span>Next.js 中间件演示</span>
+              </CardTitle>
+              <CardDescription>
+                地理位置检测 • 设备识别 • A/B 测试 • 请求拦截 • 自定义响应头
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="p-6">
+              <div className="space-y-4">
+                <p className="text-gray-700">
+                  中间件在请求完成前运行，可用于身份验证、日志记录、重定向、A/B 测试等场景。
+                  本示例展示了地理位置检测、设备类型识别、爬虫检测、A/B 测试分组等功能。
+                </p>
+                <Link
+                  href="/middleware-demo"
+                  className="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 px-6 rounded-lg font-semibold transition-all duration-300 flex items-center justify-center"
+                >
+                  查看中间件演示 <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
         {/* API 测试区域 */}
         <div className="mt-12 mb-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-4 text-center">Node Functions 测试</h2>
